@@ -1,6 +1,6 @@
-## Nau mai
+<img src="./assets/IMG_1489_preview-small.png" alt="Logo" width="128">
 
-![Logo](./assets/IMG_1489_preview-small.png)
+## Nau mai
 
 [Verification](googleedda02c8aeef79e5.html)
 
