@@ -8,7 +8,7 @@ My first pass at a page to support a Google App.
 
 [Terms of Service](terms.md)
 
-[License](LICENSE)
+[License](LICENSE.md)
 
 <img src="./assets/DF7BB3AB-7917-4DF4-A091-8088E69F60A8_1_105_c_preview.jpeg" alt="Lake Rerewhakaitu" width="512">
 
