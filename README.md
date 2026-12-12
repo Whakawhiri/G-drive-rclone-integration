@@ -1,7 +1,3 @@
-<head>
-<title>G-drive-rclone-integration homepage</title>
-<meta name="google-site-verification" content="ytPBWMcYI6MB1XjtXmFmysruL8zNK5obRHQwdI-iPys" />
-</head>  
 <img src="./assets/IMG_1489_preview-small.png" alt="Logo" width="128">
 
 ## Nau mai
