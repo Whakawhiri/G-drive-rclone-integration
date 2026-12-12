@@ -2,11 +2,11 @@
 
 ## Privacy Policy for G-drive rclone integration
 
-Last updated: December 10, 2026
-Contact: George Laking — g.laking@auckland.ac.nz
+Last updated: December 13, 2026
+Contact: George Laking — george.laking@mailme.nz
 
 1. Purpose and Scope
-  G-drive rclone integration is an OAuth client maintained by George Laking to allow invited academic collaborators ("authorized users") to connect the open-source command-line tool rclone to their respective Google Drive accounts. It is not offered to the general public and is only intended to access the Google Drive account of the user who authorizes it.
+  G-drive rclone integration is an OAuth client maintained by George Laking to allow invited collaborators and trusted contacts ("authorized users") to connect the open-source command-line tool rclone to their respective Google Drive accounts. It is not offered to the general public and is only intended to access the Google Drive account of the user who authorizes it.
 
 2. Data Access and Permissions
   When authorized by a user, rclone uses Google Drive scopes to view, download, upload, create, move, modify, or delete files, folders, and metadata within that user's Google Drive. This access is used strictly to perform the file transfer, backup, or sync tasks initiated locally by that user.
