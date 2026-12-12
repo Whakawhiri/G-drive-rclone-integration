@@ -2,7 +2,15 @@
 
 ## Nau mai
 
-My first pass at a page to support a Google App.
+G-drive-rclone-integration is a lightweight OAuth client built to connect the open-source command-line tool rclone to Google Drive.
+
+### What this app does
+
+This application enables authorised users to securely authenticate rclone on their local computers to sync, back up, and transfer files with their Google Drive accounts.
+- Local-first operation: All file transfers occur directly between your local machine and Google Drive. No data passes through or is stored on external third-party servers.
+- Intended audience: Built as a personal utility and learning project for the maintainer and invited collaborators.
+
+### Policies & Documentation
 
 [Privacy](privacy.md)
 
